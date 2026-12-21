@@ -1,10 +1,8 @@
 import { Routes, Route } from "react-router-dom";
 import "./App.css";
-import HomePage from "./components/homePage.jsx";
-import RegisterPage from "./components/registerPage.jsx";
-import LoginPage from "./components/loginPage.jsx";
-import ProductCard from "./components/productCard.jsx";
-import { FaGoogle } from "react-icons/fa";
+import HomePage from "./pages/homePage.jsx";
+import RegisterPage from "./pages/registerPage.jsx";
+import LoginPage from "./pages/loginPage.jsx";
 
 function App() {
   return (
